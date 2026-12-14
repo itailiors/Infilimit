@@ -1,0 +1,353 @@
+{
+  "studio": {
+    "name": "Infilimit",
+    "line": "Small machines that make big noise",
+    "about": "Infilimit is a one-person studio. It makes silly multiplayer games, a swarm of fake AI coders, and tools that teach you to hear and play jazz harmony. Everything is built solo, mostly at night, on free tools.",
+    "email": "infilimit.studio@gmail.com",
+    "founded": "2025",
+    "based": "Israel",
+    "socials": [
+      { "label": "Infilimit Games on YouTube", "short": "YouTube · Games", "url": "https://www.youtube.com/@InfilimitGames" },
+      { "label": "Infilimit Applications on YouTube", "short": "YouTube · Apps", "url": "https://www.youtube.com/@InfilimitApplications" },
+      { "label": "Infilimit on itch.io", "short": "itch.io", "url": "https://ogfenix.itch.io/" },
+      { "label": "Source code on GitHub", "short": "GitHub", "url": "https://github.com/itailiors" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "swarm-it",
+      "kind": "game",
+      "show": true,
+      "name": "Swarm It",
+      "tagline": "Vibe-code on stream. Make no mistakes.",
+      "status": "Live · free beta",
+      "pressure": 0.92,
+      "platforms": "Web browser (desktop)",
+      "price": "Free",
+      "genre": "Comedy simulation",
+      "released": "December 2026 (beta)",
+      "short": "A free browser game where you play a huge streamer vibe-coding client websites live: prompt a made-up AI coder, smash the SWARM IT button, and try not to go broke on the token bill.",
+      "long": [
+        "Clients send you jobs on stream. You write the prompt, your made-up AI coder builds the site, and chat watches every mistake.",
+        "When the deadline gets close you can swarm it: hundreds of agents at once, a token bill that climbs in real time, and a client who might still hate the result. Every round ends with a rating and a bill, and the question of whether it was worth it."
+      ],
+      "steps": [
+        "A client sends you a job, like a website for a time-travel agency.",
+        "Write the prompt and watch the AI coder build it on your screen.",
+        "Hit SWARM IT when you're behind. Chat loves it. Your bank doesn't.",
+        "The client rates the site and you see what the tokens cost you."
+      ],
+      "features": [
+        "A 3D streamer room: your screen, a chat monitor that never stops, and the desk",
+        "The SWARM IT button, for when one agent isn't enough",
+        "Live chat that reacts to every disaster",
+        "Short rounds that fit between two other things",
+        "Plays in the browser, nothing to install"
+      ],
+      "note": "Unofficial parody. Not affiliated with any streamer, platform or AI company.",
+      "cta": { "label": "Play free on itch.io", "url": "https://ogfenix.itch.io/swarm-it" },
+      "links": [
+        { "label": "Play on itch.io", "url": "https://ogfenix.itch.io/swarm-it" },
+        { "label": "Backup copy on GitHub Pages", "url": "https://itailiors.github.io/swarm-it-play/" }
+      ],
+      "cover": "swarm-it-screen.jpg",
+      "media": [
+        { "file": "swarm-it-screen.jpg", "alt": "Swarm It: the streamer's desk with the chat monitor, the website being built and the client's one-star review" }
+      ]
+    },
+    {
+      "id": "bet-on-dave",
+      "kind": "game",
+      "show": true,
+      "name": "Bet on Dave",
+      "tagline": "Ragdoll stunts. Your friends bet on how it goes wrong.",
+      "status": "In development · PC",
+      "pressure": 0.5,
+      "platforms": "PC (Windows)",
+      "price": "To be announced",
+      "genre": "Online party game, up to 6 players",
+      "released": "In development",
+      "short": "An online party game for up to six friends. One player is Dave, the ragdoll stunt talent. Everyone else bets chips on how the stunt ends, and buys a little sabotage to help it along.",
+      "long": [
+        "In most party games the people who aren't playing just wait for their turn. In Bet on Dave, watching is the game.",
+        "One friend lines up the stunt. The rest place their bets: clean landing, glorious wipeout, or something in between. Physics decides, live and in sync for the whole lobby, and the chips pay out. The chips are pretend; there's no real money anywhere."
+      ],
+      "steps": [
+        "One player becomes Dave and lines up a stunt.",
+        "Everyone else bets chips on how it ends, and can buy sabotage.",
+        "Physics decides, live for the whole lobby, with voice chat on.",
+        "Bets pay out, the crowd roars, and someone else is Dave next."
+      ],
+      "features": [
+        "Physics-driven ragdoll stunts, like the cannon over the gelatin",
+        "Spectator betting with chips, not real money",
+        "Sabotage you can buy to tilt the odds",
+        "Online multiplayer for up to six players",
+        "Dev vlogs on YouTube as it's built"
+      ],
+      "cta": { "label": "Watch the dev vlogs", "url": "https://www.youtube.com/@InfilimitGames" },
+      "links": [
+        { "label": "Infilimit Games on YouTube", "url": "https://www.youtube.com/@InfilimitGames" }
+      ],
+      "cover": "infilimit-games-banner.jpg",
+      "media": [
+        { "file": "infilimit-games-banner.jpg", "alt": "Dave, an orange capsule in a hard hat, launched out of a striped circus cannon over a cheering crowd" },
+        { "file": "dave.jpg", "alt": "Dave's portrait: an orange capsule with a moustache and a yellow hard hat" }
+      ]
+    },
+    {
+      "id": "reharm-daily",
+      "kind": "game",
+      "show": true,
+      "name": "Reharm Daily",
+      "tagline": "One daily sheet of jazz-harmony puzzles.",
+      "status": "Live · free daily puzzles",
+      "pressure": 0.9,
+      "platforms": "Web browser (desktop and phone)",
+      "price": "Free",
+      "genre": "Daily music puzzles",
+      "released": "2026",
+      "short": "A free daily sheet of five short music puzzles. Play in a few minutes, keep a streak across the whole sheet, share your result, and jump into Reharm Lab to learn the idea behind each one.",
+      "long": [
+        "Harmony practice is easy to skip when it means a full session. A five-minute puzzle you can do on the bus is much easier to keep up every day.",
+        "Each day brings one new puzzle per game: reharmonize a melody, climb a voice-leading ladder, repair a progression, dive down the Chord Trench, or build a walking bass line."
+      ],
+      "steps": [
+        "Open the daily sheet: one new puzzle per game, every day.",
+        "Play the ones you like, each in a few minutes.",
+        "Your streak is kept on your device, with no account.",
+        "Tap through to Reharm Lab for the lesson behind a puzzle."
+      ],
+      "features": [
+        "Five daily games on one sheet",
+        "One streak across all of them",
+        "Share your result as text",
+        "Links into Reharm Lab lessons",
+        "Free, no account, nothing leaves your device"
+      ],
+      "cta": { "label": "Play today's sheet", "url": "https://itailiors.github.io/reharm-daily/" },
+      "links": [
+        { "label": "Play Reharm Daily", "url": "https://itailiors.github.io/reharm-daily/" },
+        { "label": "Source on GitHub", "url": "https://github.com/itailiors/reharm-daily" }
+      ],
+      "cover": "reharm-daily.jpg",
+      "media": [
+        { "file": "reharm-daily.jpg", "alt": "Reharm Daily sketch: a calendar with a check mark, piano keys, a bass line and a flame" }
+      ]
+    },
+    {
+      "id": "pivot",
+      "kind": "game",
+      "show": false,
+      "name": "Pivot",
+      "tagline": "Move the piano. Together. Carefully.",
+      "status": "On the drawing board",
+      "pressure": 0.15,
+      "platforms": "PC (planned)",
+      "price": "To be announced",
+      "genre": "Co-op physics party game",
+      "released": "In early prototype",
+      "short": "A co-op physics game about moving a piano with your friends, working title Pivot.",
+      "long": ["Working title. More soon."],
+      "steps": [],
+      "features": [],
+      "cta": { "label": "Follow on YouTube", "url": "https://www.youtube.com/@InfilimitGames" },
+      "links": [],
+      "cover": "",
+      "media": []
+    },
+    {
+      "id": "reharm-lab",
+      "kind": "app",
+      "show": true,
+      "name": "Reharm Lab",
+      "tagline": "A living lead sheet that teaches you to reharmonize.",
+      "status": "Live · web app",
+      "pressure": 0.9,
+      "platforms": "Web browser, MIDI keyboard optional",
+      "price": "Free",
+      "genre": "Music practice tool",
+      "released": "2026",
+      "short": "A free jazz practice tool in the browser. Turn a dial and hear a standard reharmonized, from plain triads up to tritone subs and backdoor ii–Vs, then play it yourself on a MIDI keyboard.",
+      "long": [
+        "Reharmonization is usually learned from books and theory videos, away from the instrument. You read about substitutions but never feel them under your fingers, in time.",
+        "Reharm Lab lays a tune out as a living lead sheet. Turn the dial, or press a MIDI expression pedal, and the harmony gets richer while you listen. Plug in a keyboard and it listens back."
+      ],
+      "steps": [
+        "Open a tune and it appears as a living lead sheet.",
+        "Turn the reharmonization dial from plain to altered.",
+        "Plug in a MIDI keyboard and the Comping Coach listens to your voicings.",
+        "Collect stamps in all 12 keys as each idea sticks."
+      ],
+      "features": [
+        "Reharmonization dial with MIDI pedal control",
+        "Comping Coach that listens to your voicings",
+        "Improv Heatmap that scores your lines",
+        "Concept Passport across all 12 keys",
+        "Runs in the browser, no install"
+      ],
+      "cta": { "label": "Open Reharm Lab", "url": "https://itailiors.github.io/reharm-lab/" },
+      "links": [
+        { "label": "Open Reharm Lab", "url": "https://itailiors.github.io/reharm-lab/" },
+        { "label": "Source on GitHub", "url": "https://github.com/itailiors/reharm-lab" }
+      ],
+      "cover": "reharm-lab-screen.jpg",
+      "media": [
+        { "file": "reharm-lab-screen.jpg", "alt": "Reharm Lab: the lead sheet for Co-op Blues with the reharmonization levels across the top" },
+        { "file": "reharm-lab-icon.jpg", "alt": "Reharm Lab icon: a golden flask shaped like a piano key" }
+      ]
+    },
+    {
+      "id": "heatreel",
+      "kind": "app",
+      "show": true,
+      "name": "HeatReel",
+      "tagline": "Skip to the parts everyone rewatches.",
+      "status": "Live · Chrome extension",
+      "pressure": 0.9,
+      "platforms": "Chrome",
+      "price": "Free",
+      "genre": "Browser extension",
+      "released": "2026",
+      "short": "A free Chrome extension that plays the most replayed moments of a YouTube video as a highlight reel.",
+      "long": [
+        "YouTube already knows which moments everyone rewatches, but it only hints at it with a faint graph when you hover the progress bar.",
+        "HeatReel reads that graph, finds the real peaks, and plays them back to back in its own mini-player. Drive it from the keyboard, and drop a one-click timestamp comment on the moments that hit."
+      ],
+      "steps": [
+        "Install the extension and open a YouTube video with a most-replayed graph.",
+        "HeatReel finds the real peaks, not the noise.",
+        "Watch the reel in its mini-player, or use Alt+S and Alt+X.",
+        "Post a one-click timestamp comment on the best moments."
+      ],
+      "features": [
+        "Highlight reel built from the crowd's replay data",
+        "Mini-player overlay",
+        "Keyboard shortcuts",
+        "One-click timestamp comments",
+        "Runs entirely in your browser, no account"
+      ],
+      "cta": { "label": "Add to Chrome, free", "url": "https://chromewebstore.google.com/detail/pljkjcipfkonmhnhfkfjbhjjkbhpfihf" },
+      "links": [
+        { "label": "Chrome Web Store", "url": "https://chromewebstore.google.com/detail/pljkjcipfkonmhnhfkfjbhjjkbhpfihf" }
+      ],
+      "cover": "heatreel-screen.jpg",
+      "media": [
+        { "file": "heatreel-screen.jpg", "alt": "HeatReel's panel: a Start Smart Reel button and the list of highlight moments" }
+      ]
+    },
+    {
+      "id": "psychoscanner",
+      "kind": "app",
+      "show": true,
+      "name": "PsychoScanner",
+      "tagline": "Grade your psychometric practice test in seconds.",
+      "status": "Closed test · Android",
+      "pressure": 0.65,
+      "platforms": "Android",
+      "price": "Free during the test",
+      "genre": "Study tool",
+      "released": "Closed testing",
+      "short": "Photograph the answer sheet of an official Israeli psychometric practice exam and get your scaled score in seconds.",
+      "long": [
+        "After a three-hour practice exam, nobody wants to check every answer by hand and work out the scaled score.",
+        "PsychoScanner finds the sheet in a phone photo, flattens it, reads every mark, and gives you the 0–150 scaled score. It works on plain printouts, bent paper and dim light."
+      ],
+      "steps": [
+        "Pick which official practice exam you took.",
+        "Photograph your bubble answer sheet. No scanner needed.",
+        "The app finds the sheet, flattens it and reads every mark.",
+        "Get your results and your scaled score."
+      ],
+      "features": [
+        "Works with a phone camera on plain printouts",
+        "Copes with bent paper and dim lighting",
+        "19 official practice exams built in",
+        "Instant scaled scoring"
+      ],
+      "cta": { "label": "Ask to join the test", "url": "mailto:infilimit.studio@gmail.com?subject=PsychoScanner%20beta%20access" },
+      "links": [],
+      "cover": "psychoscanner.svg",
+      "media": [
+        { "file": "psychoscanner.svg", "alt": "PsychoScanner sketch: a student photographs a bubble answer sheet and the phone shows the score" }
+      ]
+    },
+    {
+      "id": "idea5",
+      "kind": "app",
+      "show": true,
+      "name": "Idea5",
+      "tagline": "Five minutes a day. One idea at a time.",
+      "status": "Open source · web app",
+      "pressure": 0.75,
+      "platforms": "Web and phone (installable web app)",
+      "price": "Free and open source",
+      "genre": "Creativity habit",
+      "released": "2026",
+      "short": "An offline-first app for a daily five-minute idea habit: a timer that never interrupts you, notes and voice notes, streaks and a searchable history. No account; everything stays on your device.",
+      "long": [
+        "Ideas get better with daily practice, but most note apps are built for storing things, not for showing up every day.",
+        "Idea5 gives you five minutes, a clean page and a streak. That's the whole app."
+      ],
+      "steps": [
+        "Start the five-minute timer.",
+        "Write, or record a voice note. The timer never interrupts.",
+        "Your streak grows and every session is searchable.",
+        "Add the daily reminder to your calendar."
+      ],
+      "features": [
+        "Five-minute timer",
+        "Notes and voice notes",
+        "Streaks and searchable history",
+        "Works offline, installs like an app",
+        "No account, with backup and restore"
+      ],
+      "cta": { "label": "See it on GitHub", "url": "https://github.com/itailiors/Idea5" },
+      "links": [
+        { "label": "Source on GitHub", "url": "https://github.com/itailiors/Idea5" }
+      ],
+      "cover": "idea5.svg",
+      "media": [
+        { "file": "idea5.svg", "alt": "Idea5 sketch: someone riding a giant pencil, thinking of a light bulb and a five-minute timer" }
+      ]
+    },
+    {
+      "id": "explorer2",
+      "kind": "app",
+      "show": true,
+      "name": "Explorer2",
+      "tagline": "File Explorer with tabs, split view and Total Commander keys.",
+      "status": "Live · Windows",
+      "pressure": 0.88,
+      "platforms": "Windows 11",
+      "price": "Free and open source",
+      "genre": "Desktop utility",
+      "released": "2026",
+      "short": "A Windows 11 File Explorer replacement with tabs, a side-by-side split view and Total Commander style keys, built on the real Windows shell so menus, thumbnails and previews work as usual. Built together with my dad.",
+      "long": [
+        "Windows File Explorer has no split view and little keyboard control, while classic two-pane file managers rebuild the shell and lose native menus, previews and sharing.",
+        "Explorer2 keeps the real Windows shell in every tab and adds the two-pane speed on top."
+      ],
+      "steps": [
+        "Download Explorer2.exe from the latest release and run it.",
+        "Open tabs with Ctrl+T, or split the window with Ctrl+Shift+S.",
+        "Mark files with Space, copy with F5, move with F6, peek with F3.",
+        "Optionally make it your default, so Win+E opens Explorer2."
+      ],
+      "features": [
+        "Real Windows shell views in every tab",
+        "Split mode with function keys",
+        "F3 quick viewer for PDF, Office, images and text",
+        "Light and dark mode, favorites, color themes"
+      ],
+      "cta": { "label": "Download for Windows", "url": "https://github.com/savilior/ExplorerSplit/releases/latest" },
+      "links": [
+        { "label": "Latest release on GitHub", "url": "https://github.com/savilior/ExplorerSplit/releases/latest" }
+      ],
+      "cover": "explorer2-screen.jpg",
+      "media": [
+        { "file": "explorer2-screen.jpg", "alt": "Sketch of two people at a computer moving files between Explorer2's two panes" }
+      ]
+    }
+  ]
+}
